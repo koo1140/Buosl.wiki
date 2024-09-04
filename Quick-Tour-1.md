@@ -1,7 +1,7 @@
 ## Welcome to Quick Tour. 
 #### Here we will see an app created in Buosl, and we will explain each function used.
 
-### Simple Buosl app
+# Simple Buosl app
 ```
 window.init (x buosl.default ,y buosl.default ,w buosl.default ,h buosl.default )
 window.setup ( tools )
@@ -19,6 +19,6 @@ window.ui.input.text.color ( #ff0000 )
 window.ui.input (x -100 ,y 50 ,w 120 ,h 20 ,id id_here ,border 10 ,text inputss !!! )
 window.ui.input.complete (id id_here ,text meow )
 ```
-Output preview:
+## Output preview:
 
 ![image](https://github.com/user-attachments/assets/d8643ec4-45c1-4074-82f2-3342642dae4b)

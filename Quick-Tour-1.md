@@ -22,3 +22,29 @@ window.ui.input.complete (id id_here ,text meow )
 ## Output preview:
 
 ![image](https://github.com/user-attachments/assets/d8643ec4-45c1-4074-82f2-3342642dae4b)
+
+# Now lets break down each part.
+## Focus on `GREEN` line(s).
+```diff
++ window.init (x buosl.default ,y buosl.default ,w buosl.default ,h buosl.default )
+window.setup ( tools )
+window.setup ( mini-text: MyApp )
+window.setup ( themes )
+window.import ( buosl_logo )
+window.ui.setup ( buosl.default )
+
+mainloop:
+window.setup ( topbar: buosl.default ,icon: buosl_logo ,title: My Buosl App )
+window.ui.text (x -100 ,y 100 ,size 10 ,text meow. :3 buosl supports text )
+window.ui.color ( #333 )
+window.ui.hover.color ( #00ff00 )
+window.ui.input.text.color ( #ff0000 )
+window.ui.input (x -100 ,y 50 ,w 120 ,h 20 ,id id_here ,border 10 ,text inputss !!! )
+window.ui.input.complete (id id_here ,text meow )
+```
+# Line syntax:
+```
+window.init (x X Position for app on screen ,y Y Position for app on screen ,w WIDTH of the app ,h HEIGHT of the app )
+```
+# Values reasoning:
+`buosl.default` is a placeholder for OriginOS default configurations.

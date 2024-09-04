@@ -113,3 +113,30 @@ window.ui.input.complete (id id_here ,text meow )
 - `buosl_logo` loads buosl logo as `buosl_logo` variable.
 
 ---
+# Window UI Setup
+## Focus on `GREEN` line(s).
+```diff
+window.init (x buosl.default ,y buosl.default ,w buosl.default ,h buosl.default )
+window.setup ( tools )
+window.setup ( mini-text: MyApp )
+window.setup ( themes )
+window.import ( buosl_logo )
++ window.ui.setup ( buosl.default )
+
+mainloop:
+window.setup ( topbar: buosl.default ,icon: buosl_logo ,title: My Buosl App )
+window.ui.text (x -100 ,y 100 ,size 10 ,text meow. :3 buosl supports text )
+window.ui.color ( #333 )
+window.ui.hover.color ( #00ff00 )
+window.ui.input.text.color ( #ff0000 )
+window.ui.input (x -100 ,y 50 ,w 120 ,h 20 ,id id_here ,border 10 ,text inputss !!! )
+window.ui.input.complete (id id_here ,text meow )
+```
+# Line syntax:
+```diff
++ window.ui.setup ( buosl version to set up )
+```
+# Values reasoning:
+- `buosl.default` sets up default buosl version.
+
+---
